@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/hax4us/haxRat/raw/master/server/assets/webpublic/logo.png" height="60"><br>
+<img src="https://github.com/hax4us/Tsukuyomi/raw/master/server/assets/webpublic/logo.png" height="60"><br>
 A cloud based remote android managment suite, powered by NodeJS
 </p>
 
@@ -31,23 +31,23 @@ A cloud based remote android managment suite, powered by NodeJS
 
 ## Installation
 ### For TermuxBlack Users
-- `apt install haxrat`
-- Run server `haxrat`
+- `apt install tsukuyomi`
+- Run server `tsukuyomi`
 
 ### For Termux Users
 1. Install NodeJs `apt install nodejs`
 
-2. Clone `git clone https://github.com/hax4us/haxRat.git`
+2. Clone `git clone https://github.com/hax4us/Tsukuyomi.git`
 
-3. Goto server directory `cd haxRat/server`
+3. Goto server directory `cd Tsukuyomi/server`
 
 4. Install all dependencies `npm install`
 
-5. Make a separate directory where haxrat app will be save `mkdir ~/haxrat`
+5. Make a separate directory where tsukuyomi app will be save `mkdir -p ~/tsukuyomi`
 
 6. Run server `node index.js`
 
-7. In your browser navigate to `http://<SERVER IP>:22533` & Login with default username and password ( By default server will run on localhost and to make a client APP you can use [PORTMAP](https://portmap.io) to access APP on wide area network , check below for demo to setup haxRAT with PORTMAP.)
+7. In your browser navigate to `http://<SERVER IP>:22533` & Login with default username and password ( By default server will run on localhost and to make a client APP you can use [PORTMAP](https://portmap.io) to access APP on wide area network , check below for demo to setup Tsukuyomi with PORTMAP.)
 
 ### For default PASSWORD [CLICK HERE](https://afly.pro/INTuM7)
 ### This video contains instructions for getting password [CLICK HERE](https://youtu.be/ZtZxzohfIx4)
@@ -64,4 +64,4 @@ A cloud based remote android managment suite, powered by NodeJS
 
 ## Disclaimer
 <b>I ( Lokesh Pandey a.k.a Hax4Us )  Provides no warranty with this software and will not be responsible for any direct or indirect damage caused due to the usage of this tool.<br>
-haxRat is built for both Educational and Internal use ONLY.</b>
+Tsukuyomi is built for both Educational and Internal use ONLY.</b>

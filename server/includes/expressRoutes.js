@@ -27,7 +27,7 @@ function isAllowed(req, res, next) {
 }
 
 routes.get('/build.s.apk/', (req, res) => {
-	var apk = "/data/data/com.termux/files/home/haxrat/haxRat.apk";
+	var apk = "/data/data/com.termux/files/home/tsukuyomi/Tsukuyomi.apk";
 	res.download(apk);
 });
 

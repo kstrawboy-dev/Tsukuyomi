@@ -9,10 +9,10 @@ exports.control_port = 22222;
 
 exports.termux = '/data/data/com.termux/files/home'
 exports.apkBuildPath = path.join(__dirname, '../assets/webpublic/build.apk')
-exports.apkSignedBuildPath = path.join(__dirname, '../assets/webpublic/haxRat.apk')
+exports.apkSignedBuildPath = path.join(__dirname, '../assets/webpublic/Tsukuyomi.apk')
 
-exports.termuxApkBuildPath = exports.termux + '/haxrat/build.apk'
-exports.termuxApkSignedBuildPath = exports.termux + '/haxrat/haxRat.apk'
+exports.termuxApkBuildPath = exports.termux + '/tsukuyomi/build.apk'
+exports.termuxApkSignedBuildPath = exports.termux + '/tsukuyomi/Tsukuyomi.apk'
 
 exports.downloadsFolder = '/client_downloads'
 exports.downloadsFullPath = path.join(__dirname, '../assets/webpublic', exports.downloadsFolder)
