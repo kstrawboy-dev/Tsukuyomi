@@ -1,67 +1,62 @@
-<p align="center">
-<img src="https://github.com/hax4us/Tsukuyomi/raw/master/server/assets/webpublic/logo.png" height="60"><br>
-A cloud based remote android managment suite, powered by NodeJS
-</p>
+<div align="center">
 
+<img src="https://github.com/kstrawboy-dev/Tsukuyomi/raw/master/server/assets/webpublic/logo.png" height="72" alt="Tsukuyomi Logo"><br>
 
+# TSUKUYOMI
 
-## Features
-- Screenshot Capture
-- Screen Recorder
-- Rear Camera Recorder
-- Front Camera Recorder
-- Lock Device
-- GPS Logging
-- Microphone Recording
-- View Contacts
-- SMS Logs
-- Send SMS
-- Call Logs
-- View Installed Apps
-- View Stub Permissions
-- Live Clipboard Logging
-- Live Notification Logging
-- View WiFi Networks (logs previously seen)
-- File Explorer & Downloader
-- Command Queuing
-- Built In APK Builder
+![Theme](https://img.shields.io/badge/UI-Dark%20Tsukuyomi%20%230b0d12-991b1b?style=for-the-badge&labelColor=0b0d12)
+![Platform](https://img.shields.io/badge/Termux-aarch64-dc2626?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=12161f)
+![Runtime](https://img.shields.io/badge/Node.js-Express%20%2B%20Socket.IO-e11d48?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=12161f)
 
-## TODO
-- Call Blocker
+**Remote Android Administration & Control Suite built for Termux (`aarch64`) & Node.js.**
 
-## Installation
-### For TermuxBlack Users
-- `apt install tsukuyomi`
-- Run server `tsukuyomi`
+</div>
 
-### For Termux Users
-1. Install NodeJs `apt install nodejs`
+---
 
-2. Clone `git clone https://github.com/hax4us/Tsukuyomi.git`
+## Termux Setup & Installation
 
-3. Goto server directory `cd Tsukuyomi/server`
+1. **Install Dependencies**
+     ```
+    pkg update -y && pkg upgrade -y
+    pkg install -y git nodejs-lts openjdk-17
+    ```
 
-4. Install all dependencies `npm install`
+2. **Clone Repository**
+    ```
+    cd ~
+    git clone https://github.com/kstrawboy-dev/Tsukuyomi.git
+    cd ~/Tsukuyomi/server
+    ```
 
-5. Make a separate directory where tsukuyomi app will be save `mkdir -p ~/tsukuyomi`
+3. **Install Node Modules & Prepare Output Directory**
+    ```
+    npm install
+    mkdir -p ~/tsukuyomi
+    ```
 
-6. Run server `node index.js`
+4. **Start Control Server**
+    ```
+    node index.js
+    ```
 
-7. In your browser navigate to `http://<SERVER IP>:22533` & Login with default username and password ( By default server will run on localhost and to make a client APP you can use [PORTMAP](https://portmap.io) to access APP on wide area network , check below for demo to setup Tsukuyomi with PORTMAP.)
+5. **Open Control Panel**
+    Navigate to `http://127.0.0.1:22533` in your browser.
 
-### For default PASSWORD [CLICK HERE](https://afly.pro/INTuM7)
-### This video contains instructions for getting password [CLICK HERE](https://youtu.be/ZtZxzohfIx4)
+---
 
+## Disclaimer & Credits
 
-## Thanks
- - Inspiration for the project and the basic building blocks for the Android App are based off [L3MON](https://github.com/D3VL/L3MON) 
- - [express](https://github.com/expressjs/express)
- - [node-geoip](https://github.com/bluesmoon/node-geoip)
- - [lowdb](https://github.com/typicode/lowdb)
- - [socket.io](https://github.com/socketio/socket.io)
- - [Open Street Map](https://www.openstreetmap.org)
- - [Leaflet](https://leafletjs.com/)
+- Built strictly for **educational research and authorized testing*on devices you own or have explicit permission to manage.
+- Based on the open-source architecture by Lokesh Pandey (`Hax4Us`).
 
-## Disclaimer
-<b>I ( Lokesh Pandey a.k.a Hax4Us )  Provides no warranty with this software and will not be responsible for any direct or indirect damage caused due to the usage of this tool.<br>
-Tsukuyomi is built for both Educational and Internal use ONLY.</b>
+---
+
+## Contact Me
+
+<!-- Telegram Redirect Link: -->
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-One__Step__Ahead__Of__YOU-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0b0d12)](https://t.me/One_Step_Ahead_Of_YOU)
+
+</div>
